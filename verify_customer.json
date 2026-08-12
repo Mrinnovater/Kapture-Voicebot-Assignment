@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "description": "The customer's unique account ID, e.g. ACC-88392"
+    },
+    "auth_code": {
+      "type": "string",
+      "description": "The 4-digit code or birth year provided by the user."
+    }
+  },
+  "required": [
+    "account_id",
+    "auth_code"
+  ]
+}

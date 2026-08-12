@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "description": "The customer's unique account ID"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "PTP_AGREED",
+        "ALREADY_PAID",
+        "DISPUTED",
+        "HARDSHIP_ESCALATED",
+        "WRONG_PERSON",
+        "DO_NOT_CALL",
+        "NO_RESPONSE"
+      ],
+      "description": "The standardized outcome state of the call."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Any additional context, such as hardship reasons or UPI transaction references."
+    }
+  },
+  "required": [
+    "account_id",
+    "status"
+  ]
+}

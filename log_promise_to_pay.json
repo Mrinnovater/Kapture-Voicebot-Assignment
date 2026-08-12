@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "description": "The customer's unique account ID"
+    },
+    "ptp_date": {
+      "type": "string",
+      "description": "The ISO-8601 format date agreed upon for payment, e.g., 2026-08-14"
+    },
+    "amount": {
+      "type": "number",
+      "description": "The numeric amount the customer agreed to pay."
+    }
+  },
+  "required": [
+    "account_id",
+    "ptp_date",
+    "amount"
+  ]
+}

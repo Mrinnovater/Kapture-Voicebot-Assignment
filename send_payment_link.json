@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "description": "The customer's unique account ID"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "SMS",
+        "WhatsApp"
+      ],
+      "description": "The communication channel requested by the customer."
+    }
+  },
+  "required": [
+    "account_id",
+    "channel"
+  ]
+}
